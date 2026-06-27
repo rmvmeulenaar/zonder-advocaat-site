@@ -47,12 +47,8 @@ h1,h2,h3{font-family:var(--serif);font-weight:400;letter-spacing:-.01em;line-hei
 .hero .price{font-family:var(--sans);font-size:13px;color:var(--muted);}
 .hero .price b{color:var(--ink);font-size:15px;}
 .bookshot{position:relative;}
-.bookshot .frame{position:relative;background:var(--paper);box-shadow:0 40px 80px -32px rgba(46,36,23,.55);border:1px solid var(--border);aspect-ratio:7/10;overflow:hidden;}
-.bookshot .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;mix-blend-mode:multiply;}
-.bookshot .ftype{position:absolute;left:0;right:0;top:0;padding:26px 24px;text-align:center;}
-.bookshot .ftype .k{font-family:var(--sans);font-weight:600;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--ox);}
-.bookshot .ftype .t{font-family:var(--serif);font-size:34px;line-height:.96;margin-top:8px;}
-.bookshot .ftype .t em{font-style:italic;color:var(--ox);}
+.bookshot .frame{position:relative;background:var(--paper);box-shadow:0 40px 80px -32px rgba(46,36,23,.55);border:1px solid var(--border);aspect-ratio:2/3;overflow:hidden;}
+.bookshot .frame img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;mix-blend-mode:normal;}
 @media(max-width:860px){.hero .grid{grid-template-columns:1fr;gap:32px;}.hero h1{font-size:44px;}.bookshot{max-width:300px;}}
 
 /* trust strip */
